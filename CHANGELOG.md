@@ -1,3 +1,5 @@
+# 1.0.0 (2026-11-27)
+
 # Changelog
 
 ## 0.1.0 - 2026-11-10
@@ -9,4 +11,3 @@
 - Schemas oficiais separados por ambiente, validação XSD e XMLDSig RSA-SHA256.
 - Transporte Guzzle injetável que impede desativação da verificação TLS.
 - Testes unitários e análise estática.
-
