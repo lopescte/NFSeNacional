@@ -1,0 +1,11 @@
+# Desenvolvido por Reis & Lopes Assessoria e Sistemas
+# https://www.reiselopes.com.br
+
+/vendor/
+/.phpunit.cache/
+/composer.lock
+*.pfx
+*.p12
+*.pem
+*.key
+

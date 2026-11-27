@@ -1,0 +1,20 @@
+{
+  "captured_at": "2026-11-10T23:50:00-03:00",
+  "artifacts": [
+    {
+      "environment": "producao",
+      "version": "1.01-20260209",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/nfse-esquemas_xsd-v1-01-20260209.zip",
+      "sha256": "e7935cbd9470527c6cc32984c1b2263e614183bf0139ce2733eaaed2de9a8072",
+      "directory": "production/1.01"
+    },
+    {
+      "environment": "producao_restrita",
+      "version": "1.01-20261020",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas_prod_restrita_20261020.zip",
+      "sha256": "25fdcecc651a67a216496ab10d7566631e6ed10f721e37d62c7845dadb0ea267",
+      "directory": "restricted-production/1.01"
+    }
+  ]
+}
+
